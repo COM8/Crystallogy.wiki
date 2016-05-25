@@ -1,0 +1,18 @@
+### Infusion Crafting:
+Infusion Crafting is a process where you infuse items with other items.
+
+## The Structure:
+Place one down and add on side (north, south, ...) but leave one block space between them.
+If you did it right you can see a particle effect above the center Infuser Block.
+![](http://i.imgur.com/W2nIpTg.png)
+
+## Usage:
+Example **Tool Rod**:
+
+![](http://i.imgur.com/VMDkvAh.png)
+
+First place the outer items (2x Pure Dust) on the outer Infuser Blocks.
+To start the Infusion place the center item (stick) on the center Infuser Block.
+If you did everything right I can guarantee, you will notice that it is working :-)
+
+![](http://i.imgur.com/LYvyKKq.png)
