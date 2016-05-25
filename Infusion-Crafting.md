@@ -11,7 +11,7 @@ Example **[Tool Rod](https://github.com/COM8/Crystallogy/wiki/Tool-Rod)**:
 ![](http://i.imgur.com/VMDkvAh.png)
 
 First place the outer items (2x [Pure Crystal Dust](https://github.com/COM8/Crystallogy/wiki/Pure-Crystal-Dust)) on the outer Infuser Blocks.
-To start the Infusion place the center item (stick) on the center Infuser Block.
+To start the Infusion place the center item (Stick) on the center Infuser Block.
 If you did everything right I can guarantee, you will notice that it is working :-)
 
 ![](http://i.imgur.com/LYvyKKq.png)
