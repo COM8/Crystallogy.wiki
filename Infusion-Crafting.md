@@ -6,7 +6,7 @@ If you did it right you can see a particle effect above the center [Infuser Bloc
 ![](http://i.imgur.com/W2nIpTg.png)
 
 ## Usage:
-Example **Tool Rod**:
+Example **[Tool Rod](https://github.com/COM8/Crystallogy/wiki/Tool-Rod)**:
 
 ![](http://i.imgur.com/VMDkvAh.png)
 
