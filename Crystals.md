@@ -1,5 +1,3 @@
-### Crystals:
-
 Crystals are the main recourse of Crystallogy.
 You can find them underground.
 
