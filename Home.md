@@ -2,5 +2,5 @@
 
 ## Welcome to the Wiki of Crystallogy!
 
-Please be aware that but the Wiki is not complete **yet**.
+Please be aware that the Wiki is not complete **yet**.
 
