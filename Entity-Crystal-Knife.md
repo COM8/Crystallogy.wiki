@@ -1,5 +1,5 @@
 The Entity Crystal Knife is used to get a tag from an entity by attacking it with the knife.
-Once you got a tag the knife will glow. Now you can shift right-click on an Entity Jar to move the tag to it.
+Once you got a tag the knife will glow. Now you can shift right-click on an [Entity Jar](https://github.com/COM8/Crystallogy/wiki/Entity-Jar) to move the tag to it.
 If you shift right-click in the air you can remove the tag from your knife.
 
 ![](http://i.imgur.com/JmypOSo.png)
