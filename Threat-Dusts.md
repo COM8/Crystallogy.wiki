@@ -82,4 +82,4 @@ Gives the target the Poison Potion Effect for 15 seconds.
 ### Recipe:
 You just need to [infuse](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) a Spider Eye with 3 pieces of [Green Crystal Dust](https://github.com/COM8/Crystallogy/wiki/Crystal-Dust) and a piece of [Yellow Crystal Dust](https://github.com/COM8/Crystallogy/wiki/Crystal-Dust).
 
-![](http://i.imgur.com/y8Q9wpG.png)
+![](http://i.imgur.com/Hug9v9x.png)
