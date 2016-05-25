@@ -1,4 +1,3 @@
-### Infusion Crafting:
 Infusion Crafting is a process where you infuse items with other items.
 
 ## The Structure:
