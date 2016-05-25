@@ -1,5 +1,3 @@
-### Crystal Crusher:
-
 The Crystal Crusher is used to crush Crystals from their block form in a really fine pile of dust.
 
 ## Recipe:
