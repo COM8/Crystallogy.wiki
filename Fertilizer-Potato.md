@@ -1,6 +1,6 @@
 Fertilizer Potatoes are EXTREMELY poisonous. If you eat them you get a whole bunch of negative effects so be careful!
 
 ## Recipe:
-Just combine two Crystorya with two pieces of Bone Meal, two pieces of [Green Crystal Dust](https://github.com/COM8/Crystallogy/wiki/Crystal-Dust) and three Poisonous Potatoes.
+Just combine two [Crystorya](https://github.com/COM8/Crystallogy/wiki/Crystorya)with two pieces of Bone Meal, two pieces of [Green Crystal Dust](https://github.com/COM8/Crystallogy/wiki/Crystal-Dust) and three Poisonous Potatoes.
 
 ![](http://i.imgur.com/U7nXvng.png)
