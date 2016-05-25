@@ -6,6 +6,6 @@ Once you managed to get an entity's tag you can use Thread Dusts to "play" with 
 ![](http://i.imgur.com/bDPj3PX.png)
 
 ## Recipe:
-You just need to infuse a Glass Bottle with a Eye of Ender, 2 [Pure Crystal Dusts](https://github.com/COM8/Crystallogy/wiki/Pure-Crystal-Dust) and a piece of Blaze Powder.
+You just need to [infuse](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) a Glass Bottle with a Eye of Ender, 2 [Pure Crystal Dusts](https://github.com/COM8/Crystallogy/wiki/Pure-Crystal-Dust) and a piece of Blaze Powder.
 
 ![](http://i.imgur.com/FsOIA87.png)
