@@ -1,5 +1,5 @@
 ### Infuser Block:
-The Infuser Block is used for infusing items. It is used to build the Infusion Structure.
+The Infuser Block is used for [infusing](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) items. It is used to build the Infusion Structure.
 
 ## Recipe:
 ![](http://i.imgur.com/0fBk7SP.png)
