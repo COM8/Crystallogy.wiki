@@ -3,7 +3,7 @@ Infusion Crafting is a process where you infuse items with other items.
 
 ## The Structure:
 Place one down and add on side (north, south, ...) but leave one block space between them.
-If you did it right you can see a particle effect above the center Infuser Block.
+If you did it right you can see a particle effect above the center [Infuser Block](https://github.com/COM8/Crystallogy/wiki/Infuser-Block).
 ![](http://i.imgur.com/W2nIpTg.png)
 
 ## Usage:
