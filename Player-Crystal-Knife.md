@@ -5,6 +5,6 @@ To get a tag from yourself just right-click it.
 ![](http://i.imgur.com/ERQypdX.png)
 
 ## Recipe:
-You just need to infuse a [Crystal Knife Blade](https://github.com/COM8/Crystallogy/wiki/Crystal-Knife-Blade) with a [Tool Rod](https://github.com/COM8/Crystallogy/wiki/Tool-Rod), a Diamond Sword, a Eye of Ender and a piece of Blaze Powder.
+You just need to [infuse](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) a [Crystal Knife Blade](https://github.com/COM8/Crystallogy/wiki/Crystal-Knife-Blade) with a [Tool Rod](https://github.com/COM8/Crystallogy/wiki/Tool-Rod), a Diamond Sword, a Eye of Ender and a piece of Blaze Powder.
 
 ![](http://i.imgur.com/ePlxeZM.png)
