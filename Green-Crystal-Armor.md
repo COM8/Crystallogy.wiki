@@ -1,4 +1,4 @@
-The Green Crystal Armor if completely equipped gives you a **20% Speed Boost**.
+The Green Crystal Armor, if completely equipped, gives you a **20% Speed Boost**.
 
 ![](http://i.imgur.com/053gl3p.png)
 
