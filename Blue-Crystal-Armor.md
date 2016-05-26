@@ -1,4 +1,4 @@
-The BlueCrystal Armor if completely equipped gives you **Night Vision** and **Water Breathing**.
+The Blue Crystal Armor if completely equipped gives you **Night Vision** and **Water Breathing**.
 
 ![](http://i.imgur.com/053gl3p.png)
 
