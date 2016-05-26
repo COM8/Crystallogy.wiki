@@ -1,4 +1,4 @@
-The Yellow Crystal Armor if completely equipped gives you **Haste II**.
+The Yellow, Crystal Armor if completely, equipped gives you **Haste II**.
 
 ![](http://i.imgur.com/053gl3p.png)
 
