@@ -1,4 +1,4 @@
-The Energy Crystal is used to power [The Hunter's Dream Crystal Armor](https://github.com/COM8/Crystallogy/wiki/The-Hunter's-Dream-Crystal-Armor). You just need to have a charged one in your inventory while you wear the armor.
+The Energy Crystal is used to power [The Hunter's Dream Armor](https://github.com/COM8/Crystallogy/wiki/The-Hunter's-Dream-Crystal-Armor). You just need to have a charged one in your inventory while you wear the armor.
 
 ## Recipe:
 Put 8 pieces of [Energy Dust](https://github.com/COM8/Crystallogy/wiki/Energy-Dust) in a [Crystal Compressor](https://github.com/COM8/Crystallogy/wiki/Crystal-Compressor) to create one empty Energy Crystal.
