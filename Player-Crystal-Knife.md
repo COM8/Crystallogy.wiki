@@ -1,4 +1,4 @@
-The Player Crystal Knife is used to get a tag from an player by attacking it with the knife. Once you got a tag the knife will glow. Now you can shift right-click on an Player Jar to move the tag to it. If you shift right-click in the air you can remove the tag from your knife.
+The Player Crystal Knife is used to get a tag from a player by attacking it with the knife. Once you got a tag the knife will glow. Now you can shift right-click on a Player Jar to move the tag to it. If you shift right-click in the air you can remove the tag from your knife.
 
 To get a tag from yourself just right-click it.
 
