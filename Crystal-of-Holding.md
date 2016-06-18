@@ -2,7 +2,7 @@ The Crystal of Holding is used to store entities. Once you caught one, using an 
 
 ![](http://i.imgur.com/6ogL70a.png)
 
-This image shows the three growth stages of the crystal.
+This image shows the three growth stages of the crystal. Once it reached the third stage it will begin to spread.
 
 ##Recipe:
 You just need to [infuse](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) Seeds with a [Red, Blue, Green and Yellow Crystal](https://github.com/COM8/Crystallogy/wiki/Crystals).
