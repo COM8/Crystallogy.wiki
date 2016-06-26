@@ -2,5 +2,5 @@
 
 ## Welcome to the Wiki of Crystallogy!
 
-Please be aware that the Wiki is not complete **yet**.
+### 0.9.0.1 got released. The Wiki will be up to date soon.
 
