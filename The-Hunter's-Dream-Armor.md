@@ -6,6 +6,6 @@ To get these buffs you need a charged [Energy Crystal](https://github.com/COM8/C
 ![](http://i.imgur.com/053gl3p.png)
 
 ## Recipe:
-To craft the components you need to [infuse](https://github.com/COM8/Crystallogy/wiki/Infusion-Crafting) the [Red Crystal Armor pieces](https://github.com/COM8/Crystallogy/wiki/Red-Crystal-Armor) with the [Green Crystal Armor pieces](https://github.com/COM8/Crystallogy/wiki/Green-Crystal-Armor), the Diamond Armor pieces and 2 [Gray Armor Plates](https://github.com/COM8/Crystallogy/wiki/Armor-Plates) each.
+To craft the armor pieces you just need to combine a couple pieces of [Hunter's Armor Compound](https://github.com/COM8/Crystallogy/wiki/Hunter's-Armor-Compound) in a Crafting Table.
 
-![](http://i.imgur.com/zY3XlDh.png)
+![](http://i.imgur.com/FR6KR2N.png)
