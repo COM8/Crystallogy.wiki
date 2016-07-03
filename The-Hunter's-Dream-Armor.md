@@ -1,4 +1,4 @@
-The Hunter's Dream Armor is the top tier armor of Crystallogy.
+The Hunter's Dream Armor is the top tier basic armor of Crystallogy.
 If fully equipped it gives you **Creative Flight**, **Full Damage Protection** and a **20% Speed Boost**.
 
 To get these buffs you need a charged [Energy Crystal](https://github.com/COM8/Crystallogy/wiki/Energy-Crystal) in your inventory.
