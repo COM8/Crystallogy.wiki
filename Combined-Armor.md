@@ -10,3 +10,9 @@ To craft the armor pieces you just need to combine a couple pieces of [Combined 
 
 ## Usage:
 It's used like all the other armor. If you like to remove all armor pieces from the Combined Armor, you have to shift-right click the Combined Armor piece in you hand.
+
+## Important Information:
+Not every kind of armor is working properly with the Combined Armor due to the current limitations of Minecraft armor logic.
+
+Example:
+Almost every kind of armor which requires a full suit of armor to be worn.
