@@ -4,6 +4,6 @@
 
 ### [0.9.1 Beta](http://minecraft.curseforge.com/projects/crystallogy/files/2312237) got released. The Wiki will be up to date soon.
 
-### Progress: 95% done
+### Progress: 98% done
 
 
