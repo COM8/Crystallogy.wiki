@@ -1,5 +1,5 @@
 The Combined Armor is the top tier armor of Crystallogy.
-You can combine it with different types of armor, in the Armor Combiner, to get all their benefits.
+You can combine it with different types of armor, in the [Armor Combiner](https://github.com/COM8/Crystallogy/wiki/Armor-Combiner), to use all their benefits.
 
 ![](http://i.imgur.com/V8j7ubW.png)
 
@@ -7,3 +7,6 @@ You can combine it with different types of armor, in the Armor Combiner, to get 
 To craft the armor pieces you just need to combine a couple pieces of [Combined Armor Compound](https://github.com/COM8/Crystallogy/wiki/Combined-Armor-Compound) in a Crafting Table.
 
 ![](http://i.imgur.com/FraHEiZ.png)
+
+## Usage:
+It's used like all the other armor. If you like to remove all armor pieces from the Combined Armor, you have to shift-right click the Combined Armor piece in you hand.
