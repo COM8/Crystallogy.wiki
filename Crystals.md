@@ -5,10 +5,10 @@ The best way to find them is, to hunt for them in the dark, because they act as 
 
 ![](http://i.imgur.com/FOFpR4p.png)
 
-**Green Crystals** can be found in a "depth" of **128-64**.
+**Green Crystals** can be found at a "depth" of **128-64**.
 
-**Blue Crystals** can be found in a depth of **64-48**.
+**Blue Crystals** can be found at a depth of **64-48**.
 
-**Yellow Crystals** can be found in a depth of **48-16**.
+**Yellow Crystals** can be found at a depth of **48-16**.
 
-**Red Crystals** are the rarest they can only be found in a depth of **16-0** like diamonds.
+**Red Crystals** are the rarest they can only be found at a depth of **16-0** like diamonds.
