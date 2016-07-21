@@ -11,4 +11,4 @@ The best way to find them is, to hunt for them in the dark, because they act as 
 
 **Yellow Crystals** can be found at a depth of **48-16**.
 
-**Red Crystals** are the rarest they can only be found at a depth of **16-0** like diamonds.
+**Red Crystals** are the rarest, they can only be found at a depth of **16-0** like diamonds.
