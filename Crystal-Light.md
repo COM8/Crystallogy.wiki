@@ -1,4 +1,4 @@
-Crystal Light is a strong light source but also really hot.
+Crystal Lights are a strong light source but also really hot.
 
 ![](http://i.imgur.com/7H1tie6.png)
 
