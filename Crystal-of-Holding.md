@@ -1,4 +1,4 @@
-The Crystal of Holding is used to store entities. Once you caught one, using an [Entity Grabber](https://github.com/COM8/Crystallogy/wiki/Entity-Grabber), you can release it again by shift right-clicking on a Block. You also are able to plant this crystal on Sandstone. If you planted it and it's fully grown, it will spread but only if there  is Sandstone around it. This is a way to duplicate the caught entities.
+The Crystal of Holding is used to store entities. Once you caught one, using an [Entity Grabber](https://github.com/COM8/Crystallogy/wiki/Entity-Grabber), you can release it again by shift right-clicking on a block. You also are able to plant this crystal on Sandstone. If you planted it and it's fully grown, it will spread but only if there  is Sandstone around it. This is a way to duplicate the caught entities.
 
 ![](http://i.imgur.com/6ogL70a.png)
 
