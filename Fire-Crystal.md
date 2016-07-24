@@ -1,4 +1,4 @@
-The Fire Crystal is a extremely hot version of a [Red Crystal](https://github.com/COM8/Crystallogy/wiki/Crystals).
+The Fire Crystal is an extremely hot version of a [Red Crystal](https://github.com/COM8/Crystallogy/wiki/Crystals).
 Once placed in the world it will burn every creature which comes in contact with it.
 
 ## Recipe:
