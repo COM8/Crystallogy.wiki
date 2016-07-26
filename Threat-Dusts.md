@@ -1,4 +1,4 @@
-Threat Dusts are dusts which can be apply to an [Entity Jar](https://github.com/COM8/Crystallogy/wiki/Entity-Jar) or a [Player Jar](https://github.com/COM8/Crystallogy/wiki/Player-Jar) by right-clicking the jar. They also can be eaten to apply the effects to your self.
+Threat Dusts are dusts which can be apply to an [Entity Jar](https://github.com/COM8/Crystallogy/wiki/Entity-Jar) or a [Player Jar](https://github.com/COM8/Crystallogy/wiki/Player-Jar) by right-clicking the jar. If you eat them, they apply the effect to yourself.
 
 ![](http://i.imgur.com/00cudI1.png)
 
