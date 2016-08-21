@@ -2,8 +2,13 @@
 
 ## Welcome to the Wiki of Crystallogy!
 
-### [0.9.1 Beta](http://minecraft.curseforge.com/projects/crystallogy/files/2312237) got released. The Wiki will be up to date soon.
+### Version [1.1](https://minecraft.curseforge.com/projects/crystallogy/files/2321041) added an in game wiki book, the Book of Knowledge!
+I will no longer update this wiki any more, you should use the book from now on :D
 
-### Progress: 98% done
+### How do I get one of these fancy books??
+If you start your world for the first time with any version above or equal to 1.1 it will be added to your inventory once.
+If you lost yours / want to craft a new one simply just combine a book with any of the [Crystals](https://github.com/COM8/Crystallogy/wiki/Crystals) in a crafting table.
+
+![](http://i.imgur.com/Pjo4KhT.png)
 
 
