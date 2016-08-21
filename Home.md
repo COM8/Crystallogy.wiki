@@ -7,11 +7,9 @@ I will no longer update this wiki any more, you should use the book from now on 
 
 ### How do I get one of these fancy books??
 If you start your world for the first time with any version above or equal to 1.1 it will be added to your inventory once.
-If you lost yours / want to craft a new one simply just combine a book with any of the [Crystals]
+If you lost yours / want to craft a new one simply just combine a book with any of the [Crystals](https://github.com/COM8/Crystallogy/wiki/Crystals) in a crafting table.
 
 ###Preview:
-(https://github.com/COM8/Crystallogy/wiki/Crystals) in a crafting table.
-
 ![](http://i.imgur.com/Pjo4KhT.png)
 
 
