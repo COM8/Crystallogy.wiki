@@ -2,7 +2,7 @@
 
 ## Welcome to the Wiki of Crystallogy!
 
-### Version [1.1](https://minecraft.curseforge.com/projects/crystallogy/files/2321041) added an in game wiki book, the Book of Knowledge!
+### Version [1.1](https://minecraft.curseforge.com/projects/crystallogy/files/2321041) added an ingame wiki book, the Book of Knowledge!
 I will no longer update this wiki any more, you should use the book from now on :D
 
 ### How do I get one of these fancy books??
